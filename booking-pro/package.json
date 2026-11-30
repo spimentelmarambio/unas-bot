@@ -1,0 +1,15 @@
+{
+  "name": "booking-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Booking Pro — assets del panel (React vía wp.element) y del widget público (Preact).",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "test:unit": "php tests/unit/run.php"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "preact": "^10.24.0"
+  }
+}
