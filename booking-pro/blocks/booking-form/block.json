@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "booking-pro/booking-form",
+	"title": "Booking Pro · Reservas",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Formulario de reservas con disponibilidad en tiempo real y pago con Webpay.",
+	"keywords": ["reservas", "citas", "agenda", "booking"],
+	"textdomain": "booking-pro",
+	"attributes": {
+		"branchId": { "type": "number", "default": 0 },
+		"serviceId": { "type": "number", "default": 0 },
+		"professionalId": { "type": "number", "default": 0 },
+		"theme": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": ["wide", "full"] },
+	"editorScript": "bkp-block-editor"
+}
