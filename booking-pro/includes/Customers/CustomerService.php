@@ -127,9 +127,11 @@ final class CustomerService {
 			return $data;
 		}
 		$repo     = $this->plugin->customers();
-		$existing = ( '' !== $data['email'] ? $repo->find_by_email( $data['email'] ) : null )
-			?? ( '' !== $data['rut'] ? $repo->find_by_rut( $data['rut'] ) : null );
-		if ( ! $existing && '' !== $data['rut'] ) {
+		$existing = '' !== $data['email'] ? $repo->find_by_email( $data['email'] ) : null;
+		// El RUT solo sirve de respaldo para el personal (admin). En el formulario público el correo es la identidad:
+		// vincular por RUT enviaría avisos al correo de otra persona si alguien escribe un RUT ajeno, y un cliente
+		// que cambió de correo no recibiría los de su nueva reserva.
+		if ( ! $existing && 'admin' === $source && '' !== $data['rut'] ) {
 			$existing = $repo->find_by_rut( $data['rut'] );
 		}
 

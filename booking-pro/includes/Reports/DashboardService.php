@@ -461,6 +461,9 @@ final class DashboardService {
 		} elseif ( 'integration' === Settings::str( 'payments.webpay_env' ) && 'none' !== Settings::str( 'payments.mode' ) ) {
 			$add( 'warning', __( 'Webpay en modo de pruebas', 'booking-pro' ), __( 'Los pagos usan el ambiente de integración de Transbank: no se cobra dinero real.', 'booking-pro' ), 'integrations' );
 		}
+		if ( 'none' !== Settings::str( 'payments.mode' ) && 0 === \BookingPro\Frontend\Frontend::booking_page_id() ) {
+			$add( 'danger', __( 'No hay una página con el formulario de reservas', 'booking-pro' ), __( 'Tras pagar, el cliente vuelve a esa página para ver su confirmación. Crea una página con el shortcode [booking_pro] o elígela en Ajustes.', 'booking-pro' ), 'settings' );
+		}
 		if ( 'production' === Settings::str( 'payments.webpay_env' ) && ! is_ssl() ) {
 			$add( 'danger', __( 'Tu sitio no usa HTTPS', 'booking-pro' ), __( 'Webpay en producción requiere HTTPS en la URL de retorno.', 'booking-pro' ), 'settings' );
 		}

@@ -845,6 +845,18 @@ group(
 		[ $s, $rf ] = api( 'POST', '/payments/' . $pay['id'] . '/refund', array( 'amount' => 1 ) );
 		eq( 400, $s, 'ya no queda nada por reembolsar' );
 
+		// El cliente cancela a tiempo: el reembolso automático ya figura en la respuesta que pinta la página pública.
+		as_user( 0 );
+		[ $s, $r4 ] = public_booking( $ids, ts_local( $mon, '09:00' ), array( 'pay_option' => 'full', 'customer' => array( 'first_name' => 'Rosa', 'email' => 'rosa@example.test', 'phone' => '911114444' ) ) );
+		eq( 201, $s, 'reserva de apoyo con pago' . ( 201 !== $s ? ' → ' . wp_json_encode( $r4 ) : '' ) );
+		$P->payment_service()->handle_return( 'webpay', array( 'token_ws' => $r4['checkout']['redirect']['fields']['token_ws'] ) );
+		$b4 = $P->bookings()->find_by_code( $r4['booking']['code'] );
+		[ $s, $cv ] = api( 'POST', '/public/bookings/' . $b4['code'] . '/cancel', array( 'k' => Tokens::booking( $b4 ) ) );
+		eq( 200, $s, 'el cliente cancela con reembolso automático' );
+		eq( 'cancelled', $cv['booking']['status'], 'la respuesta trae la reserva cancelada' );
+		eq( (float) $b4['total'], (float) $cv['booking']['refunded'], 'y ya refleja el reembolso (no el estado previo)' );
+		as_user( 1 );
+
 		// Pago manual (efectivo) confirma una reserva pendiente.
 		Settings::patch( array( 'general.auto_confirm' => false, 'payments.mode' => 'none' ) );
 		[ $s, $r3 ] = public_booking( $ids, ts_local( $mon, '16:30' ), array( 'customer' => array( 'first_name' => 'Ana', 'email' => 'ana@example.test', 'phone' => '911113333' ) ) );
@@ -1038,6 +1050,78 @@ group(
 		reset_db();
 		[ $s ] = api( 'POST', '/public/lookup', array( 'email' => 'nadie@example.test', 'code' => 'AAAAAAAAAA' ) );
 		eq( 404, $s, 'lookup con datos erróneos → 404 genérico' );
+	}
+);
+
+group(
+	'Página de retorno del formulario',
+	function () {
+		reset_db();
+		global $wpdb;
+		// Aislamiento: despublica (y luego restaura) las páginas del sitio que ya tengan el formulario.
+		$existing = $wpdb->get_col( "SELECT ID FROM {$wpdb->posts} WHERE post_status = 'publish' AND post_type IN ('page','post') AND (post_content LIKE '%[booking_pro%' OR post_content LIKE '%wp:booking-pro/booking-form%')" );
+		foreach ( $existing as $pid ) {
+			$wpdb->update( $wpdb->posts, array( 'post_status' => 'draft' ), array( 'ID' => (int) $pid ) );
+			clean_post_cache( (int) $pid );
+		}
+		Settings::patch( array( 'general.booking_page_id' => 0 ) );
+		delete_transient( 'bkp_detected_page' );
+		$home = home_url( '/' );
+		eq( 0, \BookingPro\Frontend\Frontend::booking_page_id(), 'sin ninguna página con el formulario → 0' );
+		eq( $home, \BookingPro\Frontend\Frontend::booking_page_url(), 'y la URL cae a la portada' );
+		Settings::patch( array( 'payments.mode' => 'optional' ) );
+		$alerts = array_column( ( new \BookingPro\Reports\DashboardService( Plugin::instance() ) )->alerts(), 'title' );
+		check( in_array( 'No hay una página con el formulario de reservas', $alerts, true ), 'con pagos activos, el dashboard avisa que falta la página' );
+		$manage = wp_insert_post( array( 'post_title' => 'Gestionar', 'post_status' => 'publish', 'post_type' => 'page', 'post_content' => '[booking_pro mode="manage"]' ) );
+		$form   = wp_insert_post( array( 'post_title' => 'Reservar', 'post_status' => 'publish', 'post_type' => 'page', 'post_content' => '<!-- wp:shortcode -->[booking_pro]<!-- /wp:shortcode -->' ) );
+		eq( (int) $form, \BookingPro\Frontend\Frontend::booking_page_id(), 'detecta la página con [booking_pro] (ignora la de gestión)' );
+		eq( get_permalink( $form ), \BookingPro\Frontend\Frontend::booking_page_url(), 'la URL de retorno apunta a esa página' );
+		$other = wp_insert_post( array( 'post_title' => 'Otra', 'post_status' => 'publish', 'post_type' => 'page', 'post_content' => '[booking_pro]' ) );
+		Settings::patch( array( 'general.booking_page_id' => (int) $other ) );
+		eq( (int) $other, \BookingPro\Frontend\Frontend::booking_page_id(), 'la página elegida en Ajustes tiene prioridad' );
+		wp_update_post( array( 'ID' => $other, 'post_status' => 'draft' ) );
+		eq( (int) $form, \BookingPro\Frontend\Frontend::booking_page_id(), 'si la elegida se despublica, vuelve a la detectada' );
+		wp_delete_post( $form, true );
+		wp_delete_post( $manage, true );
+		wp_delete_post( $other, true );
+		foreach ( $existing as $pid ) {
+			$wpdb->update( $wpdb->posts, array( 'post_status' => 'publish' ), array( 'ID' => (int) $pid ) );
+			clean_post_cache( (int) $pid );
+		}
+		delete_transient( 'bkp_detected_page' );
+		Settings::patch( array( 'general.booking_page_id' => 0, 'payments.mode' => 'none' ) );
+	}
+);
+
+group(
+	'Identidad del cliente en el formulario público',
+	function () {
+		reset_db();
+		$ids = seed();
+		$mon = next_monday( 2 );
+		$P   = Plugin::instance();
+		Settings::patch( array( 'payments.mode' => 'none' ) );
+		as_user( 0 );
+		$cust = static fn( string $email, string $name ) => array( 'first_name' => $name, 'last_name' => 'Soto', 'email' => $email, 'phone' => '912345678', 'rut' => '12.345.678-5' );
+		[ $s, $a ] = public_booking( $ids, ts_local( $mon, '09:00' ), array( 'customer' => $cust( 'dueno@example.test', 'Dueño' ) ) );
+		eq( 201, $s, 'reserva del titular del RUT' );
+		[ $s, $b ] = public_booking( $ids, ts_local( $mon, '10:30' ), array( 'customer' => $cust( 'otro@example.test', 'Otro' ) ) );
+		eq( 201, $s, 'reserva con el mismo RUT y otro correo' );
+		$ba = $P->bookings()->find_by_code( $a['booking']['code'] );
+		$bb = $P->bookings()->find_by_code( $b['booking']['code'] );
+		check( (int) $ba['customer_id'] !== (int) $bb['customer_id'], 'el RUT no vincula con el cliente de otro correo' );
+		$cb = $P->customers()->find( (int) $bb['customer_id'] );
+		eq( 'otro@example.test', $cb['email'], 'los avisos de la reserva van al correo indicado, no al de otra persona' );
+		$ca = $P->customers()->find( (int) $ba['customer_id'] );
+		eq( 'Dueño', $ca['first_name'], 'el cliente original no se modifica' );
+		[ $s, $c ] = public_booking( $ids, ts_local( $mon, '12:00' ), array( 'customer' => $cust( 'DUENO@Example.test', 'Dueño' ) ) );
+		eq( 201, $s, 'segunda reserva del mismo correo' );
+		$bc = $P->bookings()->find_by_code( $c['booking']['code'] );
+		eq( (int) $ba['customer_id'], (int) $bc['customer_id'], 'mismo correo (sin importar mayúsculas) → mismo cliente' );
+		// El personal sí puede identificar por RUT.
+		as_user( 1 );
+		$id = $P->customer_service()->upsert( array( 'first_name' => 'Dueño', 'rut' => '12.345.678-5', 'phone' => '912345678' ), 'admin' );
+		check( ! is_wp_error( $id ) && in_array( (int) $id, array( (int) $ba['customer_id'], (int) $bb['customer_id'] ), true ), 'el admin puede localizar un cliente por RUT' );
 	}
 );
 

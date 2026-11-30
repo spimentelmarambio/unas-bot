@@ -119,17 +119,18 @@ final class Admin {
 		}
 		$sections = array();
 		foreach ( self::sections() as $route => [ $title, $c ] ) {
-			$sections[ $route ] = array( 'title' => $title, 'allowed' => self::allowed( $c ), 'url' => admin_url( 'admin.php?page=' . ( 'dashboard' === $route ? 'booking-pro' : 'booking-pro-' . $route ) ) );
+			$sections[ $route ] = array( 'title' => $title, 'allowed' => self::allowed( $c ), 'url' => admin_url( 'admin.php?page=' . ( ( self::$hook_map['booking-pro'] ?? 'dashboard' ) === $route ? 'booking-pro' : 'booking-pro-' . $route ) ) );
 		}
 		$user = wp_get_current_user();
 		$boot = array(
 			'root'      => esc_url_raw( rest_url( 'bkp/v1' ) ),
 			'nonce'     => wp_create_nonce( 'wp_rest' ),
 			'route'     => self::current_route(),
+			'home'      => self::$hook_map['booking-pro'] ?? 'dashboard',
 			'caps'      => $caps,
 			'sections'  => $sections,
 			'adminUrl'  => admin_url( 'admin.php' ),
-			'user'      => array( 'id' => (int) $user->ID, 'name' => $user->display_name, 'avatar' => get_avatar_url( $user->ID, array( 'size' => 64 ) ) ),
+			'user'      => array( 'id' => (int) $user->ID, 'name' => $user->display_name, 'email' => $user->user_email, 'avatar' => get_avatar_url( $user->ID, array( 'size' => 64 ) ) ),
 			'currency'  => Settings::str( 'general.currency' ),
 			'timezone'  => wp_timezone_string(),
 			'locale'    => str_replace( '_', '-', get_user_locale() ),

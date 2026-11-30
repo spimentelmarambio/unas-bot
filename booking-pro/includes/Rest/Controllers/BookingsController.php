@@ -309,6 +309,7 @@ final class BookingsController extends BaseController {
 				'from'            => (string) $req->get_param( 'from' ),
 				'to'              => (string) $req->get_param( 'to' ),
 				'participants'    => max( 1, (int) $req->get_param( 'participants' ) ),
+				'exclude_booking_id' => (int) $req->get_param( 'exclude_booking_id' ),
 				'ignore_notice'   => true,
 			)
 		);

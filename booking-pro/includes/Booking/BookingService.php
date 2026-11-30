@@ -420,7 +420,8 @@ final class BookingService {
 		}
 		do_action( 'bkp_booking_status_changed', $new, $b['status'], Statuses::CANCELLED, $actor );
 		do_action( 'bkp_booking_cancelled', $new, $actor, $reason, $policy['refund'], $b['status'] );
-		return array( 'booking' => $new, 'refund' => $policy['refund'] );
+		// El reembolso automático se procesa dentro del hook: devolver el estado ya actualizado (pagado/reembolsado).
+		return array( 'booking' => $this->get( $id ) ?? $new, 'refund' => $policy['refund'] );
 	}
 
 	/**

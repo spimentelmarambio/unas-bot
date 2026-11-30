@@ -1,0 +1,24 @@
+{
+	"name": "booking-pro/booking-pro",
+	"description": "Plugin de WordPress para reservas y agendamiento profesional con Webpay Plus y Google.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.0"
+	},
+	"require-dev": {
+		"wp-coding-standards/wpcs": "^3.0",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1"
+	},
+	"scripts": {
+		"lint": "phpcs --standard=WordPress --extensions=php --ignore=node_modules,tests,assets includes booking-pro.php uninstall.php",
+		"test:unit": "php tests/unit/run.php",
+		"test:integration": "wp eval-file tests/integration/run.php"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}

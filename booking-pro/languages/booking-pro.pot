@@ -1,0 +1,1796 @@
+# Booking Pro — plantilla de traducción (idioma base: español de Chile).
+# Generado desde el código PHP. Las cadenas de la interfaz React del panel y del formulario público
+# están en español (es_CL) y no pasan por gettext en la versión 1.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: Booking Pro 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_CL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: booking-pro\n"
+
+#: booking-pro.php:35
+msgid "Booking Pro requiere PHP %1$s o superior. Tu servidor usa PHP %2$s."
+msgstr ""
+
+#: includes/Rest/Input.php:34 includes/Rest/Input.php:49
+msgid "%s es obligatorio."
+msgstr ""
+
+#: includes/Rest/Input.php:76 includes/Rest/Input.php:85
+msgid "%s debe ser un número."
+msgstr ""
+
+#: includes/Rest/Input.php:98
+msgid "El correo no es válido."
+msgstr ""
+
+#: includes/Rest/Input.php:104
+msgid "La zona horaria no es válida."
+msgstr ""
+
+#: includes/Rest/Input.php:112
+msgid "La fecha no es válida."
+msgstr ""
+
+#: includes/Rest/CrudController.php:173 includes/Rest/CrudController.php:180
+msgid "No se pudo guardar."
+msgstr ""
+
+#: includes/Rest/BaseController.php:43
+msgid "No tienes permiso para realizar esta acción."
+msgstr ""
+
+#: includes/Rest/BaseController.php:67
+msgid "No encontrado."
+msgstr ""
+
+#: includes/Rest/Controllers/TimeOffController.php:71
+msgid "El inicio"
+msgstr ""
+
+#: includes/Rest/Controllers/TimeOffController.php:72
+msgid "El término"
+msgstr ""
+
+#: includes/Rest/Controllers/TimeOffController.php:110
+msgid "Las fechas no son válidas."
+msgstr ""
+
+#: includes/Rest/Controllers/TimeOffController.php:113
+msgid "El término debe ser posterior al inicio."
+msgstr ""
+
+#: includes/Rest/Controllers/BookingsController.php:158 includes/Rest/Controllers/BookingsController.php:267
+msgid "Elige fecha y hora."
+msgstr ""
+
+#: includes/Rest/Controllers/BookingsController.php:210
+msgid "No se pudo crear ninguna reserva de la serie."
+msgstr ""
+
+#: includes/Rest/Controllers/BookingsController.php:250 includes/Payments/PaymentService.php:411
+msgid "Cancelación de la reserva"
+msgstr ""
+
+#: includes/Rest/Controllers/ServicesController.php:49 includes/Rest/Controllers/BranchesController.php:46 includes/Rest/Controllers/ProfessionalsController.php:43 includes/Rest/Controllers/CategoriesController.php:40
+msgid "El nombre"
+msgstr ""
+
+#: includes/Rest/Controllers/ServicesController.php:52
+msgid "La duración"
+msgstr ""
+
+#: includes/Rest/Controllers/ServicesController.php:76 includes/Rest/Controllers/SettingsController.php:99
+msgid "El abono porcentual no puede superar 100%."
+msgstr ""
+
+#: includes/Rest/Controllers/ServicesController.php:97
+msgid "Este servicio tiene reservas asociadas. Desactívalo en lugar de eliminarlo."
+msgstr ""
+
+#: includes/Rest/Controllers/AnalyticsController.php:66
+msgid "Indica el rango de fechas."
+msgstr ""
+
+#: includes/Rest/Controllers/IntegrationsController.php:123
+msgid "Conexión exitosa: Webpay aceptó las credenciales y creó una transacción de prueba (no se cobró nada)."
+msgstr ""
+
+#: includes/Rest/Controllers/IntegrationsController.php:182
+msgid "Conexión exitosa: Google resolvió \"%s\"."
+msgstr ""
+
+#: includes/Rest/Controllers/IntegrationsController.php:190
+msgid "Indica el nombre de la plantilla aprobada en Meta."
+msgstr ""
+
+#: includes/Rest/Controllers/IntegrationsController.php:193
+msgid "Mensaje enviado a WhatsApp."
+msgstr ""
+
+#: includes/Rest/Controllers/IntegrationsController.php:199 includes/Rest/Controllers/AutomationsController.php:68
+msgid "Correo inválido."
+msgstr ""
+
+#: includes/Rest/Controllers/IntegrationsController.php:202 includes/Rest/Controllers/AutomationsController.php:74
+msgid "Correo de prueba enviado a %s."
+msgstr ""
+
+#: includes/Rest/Controllers/CouponsController.php:44
+msgid "El código"
+msgstr ""
+
+#: includes/Rest/Controllers/CouponsController.php:47
+msgid "El valor del descuento"
+msgstr ""
+
+#: includes/Rest/Controllers/CouponsController.php:63
+msgid "El código debe tener al menos 3 caracteres (letras, números, - o _)."
+msgstr ""
+
+#: includes/Rest/Controllers/CouponsController.php:67
+msgid "Ya existe un cupón con ese código."
+msgstr ""
+
+#: includes/Rest/Controllers/CouponsController.php:74
+msgid "El descuento porcentual no puede superar 100%."
+msgstr ""
+
+#: includes/Rest/Controllers/CouponsController.php:96
+msgid "Este cupón ya fue utilizado. Desactívalo en lugar de eliminarlo."
+msgstr ""
+
+#: includes/Rest/Controllers/BranchesController.php:79
+msgid "Esta sucursal tiene reservas asociadas. Desactívala en lugar de eliminarla."
+msgstr ""
+
+#: includes/Rest/Controllers/BranchesController.php:98
+msgid "Ingresa una dirección."
+msgstr ""
+
+#: includes/Rest/Controllers/ProfessionalsController.php:59
+msgid "El usuario de WordPress no existe."
+msgstr ""
+
+#: includes/Rest/Controllers/ProfessionalsController.php:63
+msgid "Ese usuario ya está vinculado a otro profesional."
+msgstr ""
+
+#: includes/Rest/Controllers/ProfessionalsController.php:113
+msgid "Este profesional tiene reservas asociadas. Desactívalo en lugar de eliminarlo."
+msgstr ""
+
+#: includes/Rest/Controllers/PublicController.php:253
+msgid "No pudimos procesar tu solicitud."
+msgstr ""
+
+#: includes/Rest/Controllers/PublicController.php:257
+msgid "Por favor revisa tus datos e inténtalo nuevamente."
+msgstr ""
+
+#: includes/Rest/Controllers/PublicController.php:317
+msgid "No encontramos la reserva o el enlace no es válido."
+msgstr ""
+
+#: includes/Rest/Controllers/PublicController.php:371
+msgid "No encontramos una reserva con esos datos."
+msgstr ""
+
+#: includes/Rest/Controllers/PublicController.php:399
+msgid "Completa tu nombre, un correo válido, la fecha y acepta el tratamiento de datos."
+msgstr ""
+
+#: includes/Rest/Controllers/PublicController.php:499
+msgid "Demasiadas solicitudes. Espera unos minutos e inténtalo de nuevo."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:80
+msgid "El ID de medición de GA4 debe verse así: G-XXXXXXXXXX."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:83
+msgid "El ID del contenedor de GTM debe verse así: GTM-XXXXXXX."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:95
+msgid "Para usar Webpay en producción ingresa tu código de comercio y la llave secreta."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:144
+msgid "Información del negocio"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:145 includes/Admin/Admin.php:30
+msgid "Sucursales"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:146 includes/Admin/Admin.php:28
+msgid "Servicios"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:147 includes/Admin/Admin.php:29
+msgid "Profesionales"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:148
+msgid "Horarios"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:149
+msgid "Integración con Google"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:150
+msgid "Pagos con Webpay"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:151
+msgid "Formulario de reservas"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:172
+msgid "Paso desconocido."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:212
+msgid "Reservar hora"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:213
+msgid "Gestionar mi reserva"
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:243
+msgid "Este rol no se puede modificar."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:253
+msgid "Ingresa un nombre único para el rol."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:261
+msgid "Solo se pueden eliminar roles personalizados sin usuarios asignados."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:289
+msgid "Usuario o rol inválido."
+msgstr ""
+
+#: includes/Rest/Controllers/SettingsController.php:294
+msgid "No puedes modificar tu propio rol de administrador."
+msgstr ""
+
+#: includes/Database/Repositories/ScheduleRepository.php:53
+msgid "Horario inválido: día o sucursal incorrectos."
+msgstr ""
+
+#: includes/Database/Repositories/ScheduleRepository.php:56
+msgid "Horario inválido: usa el formato HH:MM."
+msgstr ""
+
+#: includes/Database/Repositories/ScheduleRepository.php:59
+msgid "Horario inválido: la hora de término debe ser posterior a la de inicio."
+msgstr ""
+
+#: includes/Database/Repositories/ScheduleRepository.php:78
+msgid "Horario inválido: hay tramos que se solapan en el mismo día."
+msgstr ""
+
+#: includes/Payments/Receipt.php:24
+msgid "Débito (Redcompra)"
+msgstr ""
+
+#: includes/Payments/Receipt.php:25
+msgid "Crédito (venta normal)"
+msgstr ""
+
+#: includes/Payments/Receipt.php:26
+msgid "Crédito en cuotas"
+msgstr ""
+
+#: includes/Payments/Receipt.php:27
+msgid "Crédito 3 cuotas sin interés"
+msgstr ""
+
+#: includes/Payments/Receipt.php:28
+msgid "Crédito 2 cuotas sin interés"
+msgstr ""
+
+#: includes/Payments/Receipt.php:29
+msgid "Crédito en cuotas sin interés"
+msgstr ""
+
+#: includes/Payments/Receipt.php:30
+msgid "Prepago"
+msgstr ""
+
+#: includes/Payments/Receipt.php:31
+msgid "Efectivo"
+msgstr ""
+
+#: includes/Payments/Receipt.php:32
+msgid "Transferencia"
+msgstr ""
+
+#: includes/Payments/Receipt.php:33
+msgid "Tarjeta (POS)"
+msgstr ""
+
+#: includes/Payments/Receipt.php:34
+msgid "Otro"
+msgstr ""
+
+#: includes/Payments/Receipt.php:56
+msgid "Comprobante N°"
+msgstr ""
+
+#: includes/Payments/Receipt.php:57
+msgid "Fecha de pago"
+msgstr ""
+
+#: includes/Payments/Receipt.php:58 includes/Reports/ReportService.php:165 includes/Reports/ReportService.php:190 includes/Customers/CustomerService.php:197
+msgid "Cliente"
+msgstr ""
+
+#: includes/Payments/Receipt.php:59 includes/Reports/ReportService.php:93 includes/Notifications/Templates.php:30 includes/Customers/Privacy.php:74 includes/Frontend/Frontend.php:217
+msgid "Servicio"
+msgstr ""
+
+#: includes/Payments/Receipt.php:60
+msgid "Fecha de la cita"
+msgstr ""
+
+#: includes/Payments/Receipt.php:61 includes/Frontend/Frontend.php:263
+msgid "Código de reserva"
+msgstr ""
+
+#: includes/Payments/Receipt.php:62
+msgid "Medio de pago"
+msgstr ""
+
+#: includes/Payments/Receipt.php:65
+msgid "Tarjeta"
+msgstr ""
+
+#: includes/Payments/Receipt.php:68
+msgid "Cuotas"
+msgstr ""
+
+#: includes/Payments/Receipt.php:71
+msgid "Código de autorización"
+msgstr ""
+
+#: includes/Payments/Receipt.php:74
+msgid "Orden de compra"
+msgstr ""
+
+#: includes/Payments/Receipt.php:86
+msgid "Comprobante de pago"
+msgstr ""
+
+#: includes/Payments/Receipt.php:99 includes/Notifications/Templates.php:40
+msgid "Monto pagado"
+msgstr ""
+
+#: includes/Payments/Receipt.php:103
+msgid "Este documento es un comprobante de pago de tu reserva y no reemplaza una boleta o factura tributaria."
+msgstr ""
+
+#: includes/Payments/Receipt.php:104
+msgid "Imprimir o guardar como PDF"
+msgstr ""
+
+#: includes/Payments/PaymentService.php:79
+msgid "El pago en línea no está disponible en este momento."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:82
+msgid "La pasarela no admite la moneda de esta reserva."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:85 includes/Payments/Webpay/WebpayGateway.php:65
+msgid "El monto a pagar no es válido."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:109
+msgid "No pudimos iniciar el pago."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:117
+msgid "No pudimos iniciar el pago con la pasarela. Inténtalo nuevamente."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:132
+msgid "Esta reserva ya no admite pago. Realiza una nueva reserva."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:152
+msgid "Pasarela desconocida."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:161 includes/Payments/PaymentService.php:169 includes/Payments/PaymentService.php:194
+msgid "No encontramos la transacción."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:173
+msgid "Se agotó el tiempo para pagar."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:173
+msgid "El pago fue cancelado."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:177
+msgid "El pago no se completó."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:210
+msgid "No pudimos confirmar tu pago todavía. Si te cobraron, tu reserva se confirmará automáticamente en unos minutos."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:264
+msgid "Los datos de la transacción no coinciden con la reserva."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:291
+msgid "Horario ya no disponible al confirmar el pago."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:296
+msgid "Tu pago fue recibido, pero el horario ya no estaba disponible. Te reembolsaremos el monto completo."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:310
+msgid "El pago sigue en proceso."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:346
+msgid "No se inició el pago."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:372 includes/Payments/PaymentService.php:378
+msgid "La transacción expiró sin completarse."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:462
+msgid "Solo se pueden reembolsar pagos aprobados."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:471
+msgid "El monto a reembolsar debe ser mayor que 0 y como máximo %s."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:482
+msgid "Esta pasarela no permite reembolsos automáticos."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:530 includes/Booking/BookingService.php:307 includes/Booking/BookingService.php:396 includes/Booking/BookingService.php:436 includes/Booking/BookingService.php:504
+msgid "La reserva no existe."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:533
+msgid "El monto debe ser mayor que 0."
+msgstr ""
+
+#: includes/Payments/PaymentService.php:552
+msgid "No se pudo registrar el pago."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayClient.php:74
+msgid "Respuesta inesperada de Webpay al crear la transacción."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayClient.php:80
+msgid "Webpay devolvió una URL de pago no válida."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayClient.php:120
+msgid "No pudimos comunicarnos con Webpay. Inténtalo nuevamente en unos minutos."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayClient.php:140
+msgid "Webpay rechazó las credenciales. Revisa el código de comercio y la llave secreta."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayClient.php:144
+msgid "Webpay respondió con un error."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayGateway.php:132
+msgid "Webpay no aceptó el reembolso."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayGateway.php:199
+msgid "Transacción rechazada (reintentable)."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayGateway.php:200
+msgid "Transacción rechazada."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayGateway.php:201
+msgid "Error en la transacción."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayGateway.php:202
+msgid "Rechazada por el emisor."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayGateway.php:203
+msgid "Transacción con riesgo de fraude."
+msgstr ""
+
+#: includes/Payments/Webpay/WebpayGateway.php:210
+msgid "Webpay no autorizó el pago (estado %1$s, código %2$s)."
+msgstr ""
+
+#: includes/Booking/Waitlist.php:50
+msgid "Se liberó un horario para %s"
+msgstr ""
+
+#: includes/Booking/Waitlist.php:53
+msgid "¡Se liberó un horario!"
+msgstr ""
+
+#: includes/Booking/Waitlist.php:57
+msgid "Hola %1$s, se liberó un horario para %2$s el %3$s. Reserva rápido, los cupos se llenan pronto."
+msgstr ""
+
+#: includes/Booking/Waitlist.php:64
+msgid "Reservar ahora"
+msgstr ""
+
+#: includes/Booking/Waitlist.php:65
+msgid "Recibes este correo porque te anotaste en la lista de espera."
+msgstr ""
+
+#: includes/Booking/BookingService.php:69
+msgid "Elige un horario."
+msgstr ""
+
+#: includes/Booking/BookingService.php:81
+msgid "La cantidad de personas excede el cupo del servicio."
+msgstr ""
+
+#: includes/Booking/BookingService.php:97
+msgid "Debes aceptar el tratamiento de datos personales para continuar."
+msgstr ""
+
+#: includes/Booking/BookingService.php:106
+msgid "Elige un profesional."
+msgstr ""
+
+#: includes/Booking/BookingService.php:121
+msgid "Lo sentimos, ese horario ya no está disponible. Elige otro, por favor."
+msgstr ""
+
+#: includes/Booking/BookingService.php:132
+msgid "Ese profesional no está disponible en el horario elegido."
+msgstr ""
+
+#: includes/Booking/BookingService.php:169
+msgid "El pago en línea no está disponible en este momento. Intenta más tarde o contáctanos."
+msgstr ""
+
+#: includes/Booking/BookingService.php:191
+msgid "El cliente no existe."
+msgstr ""
+
+#: includes/Booking/BookingService.php:236 includes/Coupons/CouponService.php:57
+msgid "El cupón ya alcanzó su límite de usos."
+msgstr ""
+
+#: includes/Booking/BookingService.php:246
+msgid "No pudimos guardar la reserva. Inténtalo nuevamente."
+msgstr ""
+
+#: includes/Booking/BookingService.php:289
+msgid "Lo sentimos, ese horario acaba de ser reservado. Elige otro, por favor."
+msgstr ""
+
+#: includes/Booking/BookingService.php:292
+msgid "Ya no quedan cupos para ese horario."
+msgstr ""
+
+#: includes/Booking/BookingService.php:340 includes/Booking/BookingService.php:350
+msgid "Ese horario no está disponible. Elige otro, por favor."
+msgstr ""
+
+#: includes/Booking/BookingService.php:375
+msgid "No pudimos reprogramar la reserva."
+msgstr ""
+
+#: includes/Booking/BookingService.php:413
+msgid "No pudimos cancelar la reserva."
+msgstr ""
+
+#: includes/Booking/BookingService.php:442
+msgid "Ese cambio de estado no es válido."
+msgstr ""
+
+#: includes/Booking/BookingService.php:467
+msgid "No se puede reactivar: el horario ya fue ocupado por otra reserva."
+msgstr ""
+
+#: includes/Booking/AvailabilityService.php:38
+msgid "El servicio no está disponible."
+msgstr ""
+
+#: includes/Booking/AvailabilityService.php:41
+msgid "La sucursal no está disponible."
+msgstr ""
+
+#: includes/Booking/AvailabilityService.php:44
+msgid "Este servicio no se ofrece en la sucursal elegida."
+msgstr ""
+
+#: includes/Booking/AvailabilityService.php:68
+msgid "Rango de fechas inválido."
+msgstr ""
+
+#: includes/Booking/AvailabilityService.php:71
+msgid "El rango de fechas es demasiado grande."
+msgstr ""
+
+#: includes/Booking/Statuses.php:40
+msgid "Pendiente"
+msgstr ""
+
+#: includes/Booking/Statuses.php:41
+msgid "Esperando pago"
+msgstr ""
+
+#: includes/Booking/Statuses.php:42
+msgid "Confirmada"
+msgstr ""
+
+#: includes/Booking/Statuses.php:43
+msgid "Completada"
+msgstr ""
+
+#: includes/Booking/Statuses.php:44
+msgid "Cancelada"
+msgstr ""
+
+#: includes/Booking/Statuses.php:45 includes/Reports/ReportService.php:105
+msgid "No asistió"
+msgstr ""
+
+#: includes/Booking/Statuses.php:46
+msgid "Expirada"
+msgstr ""
+
+#: includes/Booking/Policy.php:25
+msgid "Esta reserva ya no se puede cancelar."
+msgstr ""
+
+#: includes/Booking/Policy.php:31
+msgid "Las cancelaciones en línea están deshabilitadas. Contáctanos directamente."
+msgstr ""
+
+#: includes/Booking/Policy.php:39
+msgid "Solo puedes cancelar hasta %d horas antes de la cita. Contáctanos directamente."
+msgstr ""
+
+#: includes/Booking/Policy.php:54
+msgid "Esta reserva ya no se puede reprogramar."
+msgstr ""
+
+#: includes/Booking/Policy.php:60
+msgid "Las reprogramaciones en línea están deshabilitadas. Contáctanos directamente."
+msgstr ""
+
+#: includes/Booking/Policy.php:68
+msgid "Solo puedes reprogramar hasta %d horas antes de la cita. Contáctanos directamente."
+msgstr ""
+
+#: includes/Booking/Pricing.php:73
+msgid "Este servicio requiere pago en línea para confirmar la reserva."
+msgstr ""
+
+#: includes/Booking/Pricing.php:91
+msgid "Opción de pago inválida."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:395
+msgid "Manual (administración)"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:414
+msgid "Directo"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:451
+msgid "Reservas que requieren tu revisión"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:451
+msgid "%d reserva necesita atención (reembolso pendiente o conflicto de sincronización)."
+msgid_plural "%d reservas necesitan atención (reembolsos pendientes o conflictos de sincronización)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Reports/DashboardService.php:455
+msgid "Reservas por aprobar"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:455
+msgid "%d reserva espera tu confirmación."
+msgid_plural "%d reservas esperan tu confirmación."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Reports/DashboardService.php:460
+msgid "Webpay sin configurar"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:460
+msgid "Los pagos en línea están activados pero faltan las credenciales de producción."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:462
+msgid "Webpay en modo de pruebas"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:462
+msgid "Los pagos usan el ambiente de integración de Transbank: no se cobra dinero real."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:465
+msgid "No hay una página con el formulario de reservas"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:465
+msgid "Tras pagar, el cliente vuelve a esa página para ver su confirmación. Crea una página con el shortcode [booking_pro] o elígela en Ajustes."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:468
+msgid "Tu sitio no usa HTTPS"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:468
+msgid "Webpay en producción requiere HTTPS en la URL de retorno."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:473
+msgid "Google Calendar desconectado"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:473
+msgid "La cuenta %s necesita volver a conectarse."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:479
+msgid "Las tareas programadas no están corriendo"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:479
+msgid "Los recordatorios y la liberación de cupos dependen de WP-Cron. Configura un cron del servidor que llame a wp-cron.php cada 5 minutos."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:485
+msgid "Correos que no se pudieron enviar"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:485
+msgid "%d notificación falló en los últimos 7 días."
+msgid_plural "%d notificaciones fallaron en los últimos 7 días."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Reports/DashboardService.php:489
+msgid "Termina la configuración inicial"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:489
+msgid "Completa el asistente para empezar a recibir reservas."
+msgstr ""
+
+#: includes/Reports/DashboardService.php:492
+msgid "Google incompleto"
+msgstr ""
+
+#: includes/Reports/DashboardService.php:492
+msgid "Falta el secreto de cliente de Google para conectar calendarios."
+msgstr ""
+
+#: includes/Reports/ReportService.php:28
+msgid "Ingresos por servicio"
+msgstr ""
+
+#: includes/Reports/ReportService.php:29
+msgid "Rendimiento por profesional"
+msgstr ""
+
+#: includes/Reports/ReportService.php:30
+msgid "Reservas e ingresos por día"
+msgstr ""
+
+#: includes/Reports/ReportService.php:31
+msgid "Canales de adquisición"
+msgstr ""
+
+#: includes/Reports/ReportService.php:32
+msgid "Cancelaciones"
+msgstr ""
+
+#: includes/Reports/ReportService.php:33
+msgid "Uso de cupones"
+msgstr ""
+
+#: includes/Reports/ReportService.php:34
+msgid "Mejores clientes"
+msgstr ""
+
+#: includes/Reports/ReportService.php:44
+msgid "Reporte desconocido."
+msgstr ""
+
+#: includes/Reports/ReportService.php:93 includes/Reports/ReportService.php:105 includes/Reports/ReportService.php:132 includes/Reports/ReportService.php:155 includes/Reports/ReportService.php:167 includes/Reports/ReportService.php:190 includes/Admin/Admin.php:26
+msgid "Reservas"
+msgstr ""
+
+#: includes/Reports/ReportService.php:93 includes/Frontend/Frontend.php:251
+msgid "Personas"
+msgstr ""
+
+#: includes/Reports/ReportService.php:93
+msgid "Precio lista"
+msgstr ""
+
+#: includes/Reports/ReportService.php:93
+msgid "Descuentos"
+msgstr ""
+
+#: includes/Reports/ReportService.php:93 includes/Customers/Privacy.php:77 includes/Frontend/Frontend.php:244
+msgid "Total"
+msgstr ""
+
+#: includes/Reports/ReportService.php:93
+msgid "Cobrado"
+msgstr ""
+
+#: includes/Reports/ReportService.php:93 includes/Notifications/TemplateRenderer.php:91
+msgid "Reembolsado"
+msgstr ""
+
+#: includes/Reports/ReportService.php:93
+msgid "Neto"
+msgstr ""
+
+#: includes/Reports/ReportService.php:105 includes/Notifications/Templates.php:31 includes/Core/Capabilities.php:54 includes/Frontend/Frontend.php:218
+msgid "Profesional"
+msgstr ""
+
+#: includes/Reports/ReportService.php:105
+msgid "Completadas"
+msgstr ""
+
+#: includes/Reports/ReportService.php:105
+msgid "Confirmadas"
+msgstr ""
+
+#: includes/Reports/ReportService.php:105 includes/Reports/ReportService.php:132
+msgid "Canceladas"
+msgstr ""
+
+#: includes/Reports/ReportService.php:105
+msgid "% cancelación"
+msgstr ""
+
+#: includes/Reports/ReportService.php:105 includes/Reports/ReportService.php:132 includes/Reports/ReportService.php:155
+msgid "Ingresos"
+msgstr ""
+
+#: includes/Reports/ReportService.php:132
+msgid "Fecha"
+msgstr ""
+
+#: includes/Reports/ReportService.php:155
+msgid "Canal (fuente / medio)"
+msgstr ""
+
+#: includes/Reports/ReportService.php:165
+msgid "Administración"
+msgstr ""
+
+#: includes/Reports/ReportService.php:165 includes/Core/Audit.php:69
+msgid "Sistema"
+msgstr ""
+
+#: includes/Reports/ReportService.php:167
+msgid "Cancelada por"
+msgstr ""
+
+#: includes/Reports/ReportService.php:167
+msgid "Motivo"
+msgstr ""
+
+#: includes/Reports/ReportService.php:167
+msgid "Monto retenido"
+msgstr ""
+
+#: includes/Reports/ReportService.php:178
+msgid "Cupón"
+msgstr ""
+
+#: includes/Reports/ReportService.php:178
+msgid "Usos"
+msgstr ""
+
+#: includes/Reports/ReportService.php:178
+msgid "Descuento otorgado"
+msgstr ""
+
+#: includes/Reports/ReportService.php:178
+msgid "Ventas con cupón"
+msgstr ""
+
+#: includes/Reports/ReportService.php:190 includes/Customers/Privacy.php:60
+msgid "Correo"
+msgstr ""
+
+#: includes/Reports/ReportService.php:190
+msgid "Gasto neto"
+msgstr ""
+
+#: includes/Reports/ReportService.php:190
+msgid "Última reserva (UTC)"
+msgstr ""
+
+#: includes/Admin/Admin.php:25
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/Admin.php:27
+msgid "Calendario"
+msgstr ""
+
+#: includes/Admin/Admin.php:31
+msgid "Clientes"
+msgstr ""
+
+#: includes/Admin/Admin.php:32
+msgid "Pagos"
+msgstr ""
+
+#: includes/Admin/Admin.php:33
+msgid "Cupones"
+msgstr ""
+
+#: includes/Admin/Admin.php:34
+msgid "Automatizaciones"
+msgstr ""
+
+#: includes/Admin/Admin.php:35
+msgid "Integraciones"
+msgstr ""
+
+#: includes/Admin/Admin.php:36
+msgid "Reportes"
+msgstr ""
+
+#: includes/Admin/Admin.php:37
+msgid "Configuración"
+msgstr ""
+
+#: includes/Admin/Admin.php:85
+msgid "Asistente de configuración"
+msgstr ""
+
+#: includes/Admin/Admin.php:102
+msgid "Cargando Booking Pro…"
+msgstr ""
+
+#: includes/Admin/Admin.php:102
+msgid "Booking Pro requiere JavaScript."
+msgstr ""
+
+#: includes/Admin/Admin.php:173
+msgid "Abrir panel"
+msgstr ""
+
+#: includes/Notifications/Ics.php:29
+msgid "Código de reserva: %s"
+msgstr ""
+
+#: includes/Notifications/Ics.php:44 includes/Integrations/Google/CalendarSync.php:193
+msgid "Reserva"
+msgstr ""
+
+#: includes/Notifications/Ics.php:50
+msgid "Recordatorio de tu cita"
+msgstr ""
+
+#: includes/Notifications/NotificationService.php:292
+msgid "Plantilla desconocida."
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:70 includes/Frontend/Frontend.php:261
+msgid "Unirme a la videollamada"
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:80
+msgid "Cómo llegar (Google Maps)"
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:87
+msgid "No requiere pago"
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:88
+msgid "Pendiente de pago"
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:89
+msgid "Abono recibido"
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:90
+msgid "Pagado"
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:92
+msgid "Reembolso parcial"
+msgstr ""
+
+#: includes/Notifications/TemplateRenderer.php:132
+msgid "Motivo: %s"
+msgstr ""
+
+#: includes/Notifications/Templates.php:22
+msgid "Nombre del negocio"
+msgstr ""
+
+#: includes/Notifications/Templates.php:23
+msgid "Teléfono del negocio"
+msgstr ""
+
+#: includes/Notifications/Templates.php:24
+msgid "Correo del negocio"
+msgstr ""
+
+#: includes/Notifications/Templates.php:25
+msgid "Nombre completo del cliente"
+msgstr ""
+
+#: includes/Notifications/Templates.php:26
+msgid "Nombre del cliente"
+msgstr ""
+
+#: includes/Notifications/Templates.php:27
+msgid "Correo del cliente"
+msgstr ""
+
+#: includes/Notifications/Templates.php:28
+msgid "Teléfono del cliente"
+msgstr ""
+
+#: includes/Notifications/Templates.php:29
+msgid "Código de la reserva"
+msgstr ""
+
+#: includes/Notifications/Templates.php:32 includes/Frontend/Frontend.php:216
+msgid "Sucursal"
+msgstr ""
+
+#: includes/Notifications/Templates.php:33
+msgid "Dirección de la sucursal"
+msgstr ""
+
+#: includes/Notifications/Templates.php:34
+msgid "Fecha (ej. martes 3 de diciembre de 2030)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:35
+msgid "Hora de inicio"
+msgstr ""
+
+#: includes/Notifications/Templates.php:36
+msgid "Hora de término"
+msgstr ""
+
+#: includes/Notifications/Templates.php:37
+msgid "Duración en minutos"
+msgstr ""
+
+#: includes/Notifications/Templates.php:38
+msgid "Cantidad de personas"
+msgstr ""
+
+#: includes/Notifications/Templates.php:39
+msgid "Total de la reserva"
+msgstr ""
+
+#: includes/Notifications/Templates.php:41
+msgid "Saldo pendiente"
+msgstr ""
+
+#: includes/Notifications/Templates.php:42
+msgid "Estado del pago"
+msgstr ""
+
+#: includes/Notifications/Templates.php:43
+msgid "Enlace para gestionar la reserva"
+msgstr ""
+
+#: includes/Notifications/Templates.php:44
+msgid "Enlace para agregar al calendario"
+msgstr ""
+
+#: includes/Notifications/Templates.php:45
+msgid "Enlace al comprobante de pago"
+msgstr ""
+
+#: includes/Notifications/Templates.php:46
+msgid "Enlace de indicaciones (Google Maps)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:47
+msgid "Enlace de videollamada (Google Meet)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:48
+msgid "Bloque con el enlace de Meet (solo si es online)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:49
+msgid "Bloque con dirección y mapa (solo si es presencial)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:50
+msgid "Motivo de cancelación"
+msgstr ""
+
+#: includes/Notifications/Templates.php:51
+msgid "Política de cancelación"
+msgstr ""
+
+#: includes/Notifications/Templates.php:52
+msgid "Notas de la reserva"
+msgstr ""
+
+#: includes/Notifications/Templates.php:76
+msgid "Confirmación de reserva (cliente)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:83
+msgid "Reserva recibida, pendiente de aprobación (cliente)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:90
+msgid "Reserva reprogramada (cliente)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:97
+msgid "Reserva cancelada (cliente)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:104
+msgid "Recordatorio de reserva (cliente)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:111
+msgid "Confirmación de pago (cliente)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:118
+msgid "Reembolso procesado (cliente)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:125
+msgid "Nueva reserva (administrador y profesional)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:132
+msgid "Reserva reprogramada (administrador y profesional)"
+msgstr ""
+
+#: includes/Notifications/Templates.php:139
+msgid "Reserva cancelada (administrador y profesional)"
+msgstr ""
+
+#: includes/Notifications/Channels/EmailChannel.php:21
+msgid "Correo del destinatario inválido."
+msgstr ""
+
+#: includes/Notifications/Channels/EmailChannel.php:55
+msgid "No se pudo enviar el correo."
+msgstr ""
+
+#: includes/Notifications/Channels/WhatsAppChannel.php:40
+msgid "WhatsApp no está configurado."
+msgstr ""
+
+#: includes/Notifications/Channels/WhatsAppChannel.php:44
+msgid "Teléfono inválido para WhatsApp."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:59
+msgid "Ingresa el nombre."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:62
+msgid "Ingresa un correo electrónico válido."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:65
+msgid "Ingresa al menos un correo o un teléfono."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:68
+msgid "Ingresa un teléfono de contacto."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:71
+msgid "El teléfono no es válido."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:77
+msgid "El RUT no es válido. Revisa el dígito verificador."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:81
+msgid "Ingresa tu RUT."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:158
+msgid "No se pudo guardar al cliente."
+msgstr ""
+
+#: includes/Customers/CustomerService.php:198
+msgid "eliminado"
+msgstr ""
+
+#: includes/Customers/Privacy.php:30 includes/Customers/Privacy.php:39
+msgid "Booking Pro: clientes y reservas"
+msgstr ""
+
+#: includes/Customers/Privacy.php:55
+msgid "Cliente (Booking Pro)"
+msgstr ""
+
+#: includes/Customers/Privacy.php:58 includes/Frontend/Frontend.php:233
+msgid "Nombre"
+msgstr ""
+
+#: includes/Customers/Privacy.php:59 includes/Frontend/Frontend.php:237
+msgid "RUT"
+msgstr ""
+
+#: includes/Customers/Privacy.php:61 includes/Frontend/Frontend.php:236
+msgid "Teléfono"
+msgstr ""
+
+#: includes/Customers/Privacy.php:62 includes/Customers/Privacy.php:78
+msgid "Notas"
+msgstr ""
+
+#: includes/Customers/Privacy.php:63
+msgid "Consentimiento otorgado"
+msgstr ""
+
+#: includes/Customers/Privacy.php:70
+msgid "Reservas (Booking Pro)"
+msgstr ""
+
+#: includes/Customers/Privacy.php:73
+msgid "Código"
+msgstr ""
+
+#: includes/Customers/Privacy.php:75
+msgid "Fecha (UTC)"
+msgstr ""
+
+#: includes/Customers/Privacy.php:76
+msgid "Estado"
+msgstr ""
+
+#: includes/Customers/Privacy.php:96
+msgid "Se anonimizó al cliente. Las reservas y pagos se conservan sin datos personales por obligaciones contables y tributarias."
+msgstr ""
+
+#: includes/Customers/Privacy.php:105
+msgid "Reservas en línea"
+msgstr ""
+
+#: includes/Customers/Privacy.php:106
+msgid "Cuando reservas una hora recopilamos tu nombre, correo, teléfono y, opcionalmente, tu RUT, además del historial de tus reservas y pagos. Usamos estos datos para gestionar tu cita, enviarte confirmaciones y recordatorios, y cumplir obligaciones legales. Los pagos con tarjeta se procesan en Webpay (Transbank): no almacenamos los datos completos de tu tarjeta. Si el negocio lo habilita, tus reservas pueden sincronizarse con Google Calendar y las videollamadas realizarse con Google Meet."
+msgstr ""
+
+#: includes/Customers/Privacy.php:107
+msgid "Puedes solicitar acceso, rectificación o supresión de tus datos contactando al negocio."
+msgstr ""
+
+#: includes/Support/Dates.php:18
+msgid "lunes"
+msgstr ""
+
+#: includes/Support/Dates.php:19
+msgid "martes"
+msgstr ""
+
+#: includes/Support/Dates.php:20
+msgid "miércoles"
+msgstr ""
+
+#: includes/Support/Dates.php:21
+msgid "jueves"
+msgstr ""
+
+#: includes/Support/Dates.php:22
+msgid "viernes"
+msgstr ""
+
+#: includes/Support/Dates.php:23
+msgid "sábado"
+msgstr ""
+
+#: includes/Support/Dates.php:24
+msgid "domingo"
+msgstr ""
+
+#: includes/Support/Dates.php:31
+msgid "enero"
+msgstr ""
+
+#: includes/Support/Dates.php:32
+msgid "febrero"
+msgstr ""
+
+#: includes/Support/Dates.php:33
+msgid "marzo"
+msgstr ""
+
+#: includes/Support/Dates.php:34
+msgid "abril"
+msgstr ""
+
+#: includes/Support/Dates.php:35
+msgid "mayo"
+msgstr ""
+
+#: includes/Support/Dates.php:36
+msgid "junio"
+msgstr ""
+
+#: includes/Support/Dates.php:37
+msgid "julio"
+msgstr ""
+
+#: includes/Support/Dates.php:38
+msgid "agosto"
+msgstr ""
+
+#: includes/Support/Dates.php:39
+msgid "septiembre"
+msgstr ""
+
+#: includes/Support/Dates.php:40
+msgid "octubre"
+msgstr ""
+
+#: includes/Support/Dates.php:41
+msgid "noviembre"
+msgstr ""
+
+#: includes/Support/Dates.php:42
+msgid "diciembre"
+msgstr ""
+
+#: includes/Support/Dates.php:51
+msgid "%1$s %2$d de %3$s de %4$d"
+msgstr ""
+
+#: includes/Coupons/CouponService.php:35
+msgid "El cupón no es válido."
+msgstr ""
+
+#: includes/Coupons/CouponService.php:39
+msgid "El cupón aún no está vigente."
+msgstr ""
+
+#: includes/Coupons/CouponService.php:42
+msgid "El cupón ya expiró."
+msgstr ""
+
+#: includes/Coupons/CouponService.php:45
+msgid "El cupón no aplica a este servicio."
+msgstr ""
+
+#: includes/Coupons/CouponService.php:51
+msgid "El cupón requiere un monto mínimo de %s."
+msgstr ""
+
+#: includes/Coupons/CouponService.php:62
+msgid "Ya usaste este cupón el máximo de veces permitido."
+msgstr ""
+
+#: includes/Integrations/Google/GoogleModule.php:74
+msgid "No tienes permiso para conectar cuentas de Google."
+msgstr ""
+
+#: includes/Integrations/Google/GoogleModule.php:84
+msgid "La solicitud de conexión caducó o no es válida. Inténtalo de nuevo."
+msgstr ""
+
+#: includes/Integrations/Google/GoogleModule.php:88
+msgid "Cancelaste la autorización en Google."
+msgstr ""
+
+#: includes/Integrations/Google/GoogleModule.php:88
+msgid "Google no devolvió un código de autorización."
+msgstr ""
+
+#: includes/Integrations/Google/Maps.php:89
+msgid "Configura la llave de Google Maps en Integraciones."
+msgstr ""
+
+#: includes/Integrations/Google/Maps.php:100
+msgid "Google no encontró esa dirección."
+msgstr ""
+
+#: includes/Integrations/Google/Maps.php:103
+msgid "Google Maps respondió: %1$s %2$s"
+msgstr ""
+
+#: includes/Integrations/Google/CalendarSync.php:183
+msgid "Reserva %s"
+msgstr ""
+
+#: includes/Integrations/Google/CalendarSync.php:184
+msgid "Cliente: %s"
+msgstr ""
+
+#: includes/Integrations/Google/CalendarSync.php:187
+msgid "Teléfono: %s"
+msgstr ""
+
+#: includes/Integrations/Google/CalendarSync.php:190
+msgid "Notas: %s"
+msgstr ""
+
+#: includes/Integrations/Google/CalendarSync.php:342
+msgid "Evento eliminado en Google Calendar"
+msgstr ""
+
+#: includes/Integrations/Google/OAuth.php:48
+msgid "Primero ingresa el ID de cliente y el secreto de Google (OAuth)."
+msgstr ""
+
+#: includes/Integrations/Google/OAuth.php:107
+msgid "Google rechazó la autorización (%s)."
+msgstr ""
+
+#: includes/Integrations/Google/OAuth.php:126
+msgid "Google no entregó un token de actualización. Revoca el acceso de esta app en tu cuenta de Google (myaccount.google.com/permissions) y vuelve a conectar."
+msgstr ""
+
+#: includes/Integrations/Google/OAuth.php:163 includes/Integrations/Google/OAuth.php:192
+msgid "La conexión con Google caducó. Vuelve a conectar la cuenta."
+msgstr ""
+
+#: includes/Core/Capabilities.php:21
+msgid "Ver el dashboard"
+msgstr ""
+
+#: includes/Core/Capabilities.php:22
+msgid "Ver reservas de todos los profesionales"
+msgstr ""
+
+#: includes/Core/Capabilities.php:23
+msgid "Crear y gestionar reservas"
+msgstr ""
+
+#: includes/Core/Capabilities.php:24
+msgid "Gestionar servicios"
+msgstr ""
+
+#: includes/Core/Capabilities.php:25
+msgid "Gestionar profesionales y horarios"
+msgstr ""
+
+#: includes/Core/Capabilities.php:26
+msgid "Gestionar sucursales"
+msgstr ""
+
+#: includes/Core/Capabilities.php:27
+msgid "Gestionar clientes"
+msgstr ""
+
+#: includes/Core/Capabilities.php:28
+msgid "Ver pagos"
+msgstr ""
+
+#: includes/Core/Capabilities.php:29
+msgid "Reembolsar pagos"
+msgstr ""
+
+#: includes/Core/Capabilities.php:30
+msgid "Gestionar cupones"
+msgstr ""
+
+#: includes/Core/Capabilities.php:31
+msgid "Gestionar automatizaciones y plantillas"
+msgstr ""
+
+#: includes/Core/Capabilities.php:32
+msgid "Gestionar integraciones"
+msgstr ""
+
+#: includes/Core/Capabilities.php:33
+msgid "Ver reportes"
+msgstr ""
+
+#: includes/Core/Capabilities.php:34
+msgid "Exportar datos (CSV)"
+msgstr ""
+
+#: includes/Core/Capabilities.php:35
+msgid "Gestionar configuración"
+msgstr ""
+
+#: includes/Core/Capabilities.php:36
+msgid "Gestionar roles y permisos"
+msgstr ""
+
+#: includes/Core/Capabilities.php:37
+msgid "Ver auditoría"
+msgstr ""
+
+#: includes/Core/Capabilities.php:46
+msgid "Gerente de reservas"
+msgstr ""
+
+#: includes/Core/Capabilities.php:50
+msgid "Recepcionista"
+msgstr ""
+
+#: includes/Core/Cron.php:39
+msgid "Cada 5 minutos (Booking Pro)"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:20
+msgid "Booking Pro · Reservas"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:36
+msgid "Formulario"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:37
+msgid "ID de sucursal (opcional)"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:38
+msgid "ID de servicio (opcional)"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:39
+msgid "ID de profesional (opcional)"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:43
+msgid "Tema"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:46
+msgid "Según ajustes"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:46
+msgid "Claro"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:46
+msgid "Oscuro"
+msgstr ""
+
+#: includes/Frontend/ElementorWidget.php:46
+msgid "Automático"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:206
+msgid "Activa JavaScript para reservar en línea."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:214
+msgid "Continuar"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:215
+msgid "Volver"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:219
+msgid "Fecha y hora"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:220
+msgid "Tus datos"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:221
+msgid "Confirmación"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:222
+msgid "Cualquier profesional"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:223
+msgid "Te asignamos a quien tenga disponibilidad."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:224
+msgid "min"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:225
+msgid "Gratis"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:226
+msgid "Online"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:227
+msgid "No hay horarios disponibles este día."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:228
+msgid "Cargando…"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:229
+msgid "Mañana"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:230
+msgid "Tarde"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:231
+msgid "Noche"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:232
+msgid "cupos"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:234
+msgid "Apellido"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:235
+msgid "Correo electrónico"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:238
+msgid "Comentarios (opcional)"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:239
+msgid "Cupón de descuento"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:240
+msgid "Aplicar"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:241
+msgid "Confirmar reserva"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:242
+msgid "Pagar y confirmar"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:243
+msgid "Resumen"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:245
+msgid "Descuento"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:246
+msgid "Pagar ahora"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:247
+msgid "Pagar abono"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:248
+msgid "Pagar el total"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:249
+msgid "Pagar en el local"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:250
+msgid "Saldo en el local"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:252
+msgid "Avísame si se libera un horario"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:253
+msgid "¡Listo! Te avisaremos por correo si se libera un horario."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:254
+msgid "Cómo llegar"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:255
+msgid "Agregar al calendario"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:256
+msgid "Ver comprobante"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:257
+msgid "Gestionar reserva"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:258
+msgid "Cancelar reserva"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:259
+msgid "Cambiar fecha u hora"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:260
+msgid "Reintentar pago"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:262
+msgid "Encuentra tu reserva"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:264
+msgid "Buscar"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:265
+msgid "Modo de pruebas: no se cobrará dinero real."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:266
+msgid "política de privacidad"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:267
+msgid "términos y condiciones"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:268
+msgid "Quiero recibir novedades y promociones (opcional)."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:330
+msgid "El comprobante no existe o el enlace no es válido."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:340
+msgid "La reserva no existe o el enlace no es válido."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:347
+msgid "Página no encontrada."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:364
+msgid "No pudimos procesar el retorno del pago."
+msgstr ""

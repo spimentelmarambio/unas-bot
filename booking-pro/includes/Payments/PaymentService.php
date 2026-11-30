@@ -572,7 +572,7 @@ final class PaymentService {
 		return add_query_arg(
 			array(
 				'bkp_endpoint' => 'receipt',
-				'p'            => (int) $payment['id'],
+				'bkp_p'        => (int) $payment['id'],
 				'k'            => Tokens::receipt( $payment ),
 			),
 			home_url( '/' )

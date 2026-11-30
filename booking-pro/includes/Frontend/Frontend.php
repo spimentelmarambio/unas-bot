@@ -32,6 +32,9 @@ final class Frontend {
 		add_action( 'wp_head', array( self::class, 'print_head' ), 1 );
 		add_action( 'wp_body_open', array( self::class, 'print_body_open' ) );
 		add_action( 'elementor/widgets/register', array( self::class, 'register_elementor_widget' ) );
+		foreach ( array( 'save_post', 'deleted_post', 'trashed_post', 'untrashed_post' ) as $hook ) {
+			add_action( $hook, static function (): void { delete_transient( 'bkp_detected_page' ); } );
+		}
 	}
 
 	/* ---------------------------------------------------------------------------------------
@@ -40,11 +43,50 @@ final class Frontend {
 
 	/** Página donde vive el widget (para volver tras el pago). */
 	public static function booking_page_url(): string {
+		$id = self::booking_page_id();
+		return $id ? (string) get_permalink( $id ) : home_url( '/' );
+	}
+
+	/**
+	 * ID de la página con el formulario de reservas: la elegida en Ajustes o, si falta o está despublicada,
+	 * la primera página publicada que contenga el shortcode/bloque. Devuelve 0 si no existe ninguna
+	 * (el cliente que paga no puede volver a un sitio sin formulario: el dashboard lo avisa).
+	 */
+	public static function booking_page_id(): int {
 		$id = (int) Settings::get( 'general.booking_page_id', 0 );
 		if ( $id && 'publish' === get_post_status( $id ) ) {
-			return (string) get_permalink( $id );
+			return $id;
 		}
-		return home_url( '/' );
+		$cached = get_transient( 'bkp_detected_page' );
+		if ( false !== $cached ) {
+			$cached = (int) $cached;
+			if ( 0 === $cached || 'publish' === get_post_status( $cached ) ) {
+				return $cached;
+			}
+		}
+		global $wpdb;
+		$like_sc    = '%' . $wpdb->esc_like( '[booking_pro' ) . '%';
+		$like_block = '%' . $wpdb->esc_like( 'wp:booking-pro/booking-form' ) . '%';
+		$rows       = $wpdb->get_results(
+			$wpdb->prepare(
+				"SELECT ID, post_content FROM {$wpdb->posts} WHERE post_status = 'publish' AND post_type IN ('page','post') AND (post_content LIKE %s OR post_content LIKE %s) ORDER BY (post_type = 'page') DESC, ID ASC LIMIT 20",
+				$like_sc,
+				$like_block
+			),
+			ARRAY_A
+		);
+		$found = 0;
+		foreach ( (array) $rows as $row ) {
+			$content = (string) $row['post_content'];
+			// Cuenta el formulario de reservas, no la página de gestión ([booking_pro_manage] o mode="manage").
+			$is_form = has_block( 'booking-pro/booking-form', $content ) || ( has_shortcode( $content, 'booking_pro' ) && false === stripos( $content, 'mode="manage"' ) && false === stripos( $content, "mode='manage'" ) );
+			if ( $is_form ) {
+				$found = (int) $row['ID'];
+				break;
+			}
+		}
+		set_transient( 'bkp_detected_page', $found, HOUR_IN_SECONDS );
+		return $found;
 	}
 
 	/** URL de confirmación/estado de una reserva (la muestra el propio widget). */
@@ -274,13 +316,14 @@ final class Frontend {
 			return;
 		}
 		nocache_headers();
+		status_header( 200 ); // WP puede haber marcado 404 al no encontrar una entrada; cada endpoint fija luego su propio estado.
 		switch ( $endpoint ) {
 			case 'webpay_return':
 				self::endpoint_payment_return( 'webpay' );
 				break;
 			case 'receipt':
 				// phpcs:disable WordPress.Security.NonceVerification.Recommended -- acceso por token HMAC del comprobante.
-				$id  = isset( $_GET['p'] ) ? absint( $_GET['p'] ) : 0;
+				$id  = isset( $_GET['bkp_p'] ) ? absint( $_GET['bkp_p'] ) : 0;
 				$key = isset( $_GET['k'] ) ? sanitize_text_field( wp_unslash( $_GET['k'] ) ) : '';
 				// phpcs:enable
 				if ( ! Receipt::output( $id, $key ) ) {
